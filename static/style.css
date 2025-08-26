@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ff4b5c, #4b79ff);
+  color: #fff;
+  text-align: center;
+}
+
+nav a {
+  color: yellow;
+  text-decoration: none;
+  margin: 0 10px;
+}

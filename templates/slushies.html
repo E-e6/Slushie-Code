@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Slushies</h1>
+<ul>
+  {% for id,name,color in slushies %}
+    <li>{{ name }} - {{ color }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}
